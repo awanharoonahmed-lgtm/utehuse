@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uthuse – forside (prøve)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f2f5ee; --surface:#e4ebdc; --ink:#1d2a22; --muted:#4d5d52; --accent:#c4472b; --accent-ink:#fff; --line:#c9d3be;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#14201a;--surface:#1d2d24;--ink:#eef2e8;--muted:#a9b8ac;--accent:#e0664a;--accent-ink:#14201a;--line:#2f4237;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#14201a;--surface:#1d2d24;--ink:#eef2e8;--muted:#a9b8ac;--accent:#e0664a;--accent-ink:#14201a;--line:#2f4237;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.banner{background:var(--ink);color:var(--bg);font-size:14px;text-align:center;padding:8px 14px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:28px}
+nav span{margin-left:20px;font-weight:500;color:var(--muted)}
+.hero{padding:48px 0 64px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-0.02em}
+.hero p{font-size:19px;color:var(--muted);max-width:46ch;margin:22px 0 28px}
+.btn{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-ink);padding:14px 26px;border-radius:999px;border:0;cursor:default}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
+.ridge{width:100%;height:auto;display:block}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;padding-bottom:56px}
+.cat{background:var(--surface);border-radius:18px;padding:22px}
+.cat h3{font-size:22px;margin-bottom:6px}
+.cat p{margin:0;color:var(--muted);font-size:15px}
+footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:760px){.hero{grid-template-columns:1fr}nav span{margin:0 16px 0 0}.btn.ghost{margin:10px 0 0}}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<div class="banner">Prøveforside. Knappene og menyen fungerer ikke ennå, og tekstene er plassholdere.</div>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">Uthuse</div>
+    <nav aria-label="Meny (visning)"><span>Utstyr</span><span>Om oss</span><span>Kontakt</span></nav>
+  </header>
+  <div class="hero">
+    <div>
+      <h1>Alt du trenger for å komme deg ut.</h1>
+      <p>Friluftsutstyr i Lillestrøm, valgt ut av folk som bruker det selv. Kom innom for råd, eller se utvalget på nett.</p>
+      <button class="btn" type="button" aria-disabled="true">Se utstyr</button><button class="btn ghost" type="button" aria-disabled="true">Finn oss</button>
+    </div>
+    <svg class="ridge" viewBox="0 0 400 300" role="img" aria-label="Illustrasjon av fjell og skog">
+      <rect width="400" height="300" rx="24" fill="var(--surface)"/>
+      <circle cx="300" cy="80" r="30" fill="var(--accent)"/>
+      <path d="M0 220 L90 110 L150 175 L230 70 L330 200 L400 150 L400 300 L0 300Z" fill="var(--ink)" opacity=".85"/>
+      <path d="M0 260 L70 200 L130 250 L210 190 L300 255 L400 205 L400 300 L0 300Z" fill="var(--muted)" opacity=".55"/>
+      <g fill="var(--ink)"><path d="M40 300 L58 250 L76 300Z"/><path d="M70 300 L92 235 L114 300Z"/><path d="M320 300 L340 245 L360 300Z"/></g>
+    </svg>
+  </div>
+  <div class="cats">
+    <div class="cat"><h3>Kle deg riktig</h3><p>Klær, jakker og sko for norsk vær.</p></div>
+    <div class="cat"><h3>Ligg og sov ute</h3><p>Telt, soveposer og underlag.</p></div>
+    <div class="cat"><h3>Lag mat på tur</h3><p>Primus, kjeler og kjøkkenutstyr.</p></div>
+    <div class="cat"><h3>Finn frem</h3><p>Sekker, kart og hodelykter.</p></div>
+  </div>
+</div>
+<footer><div class="wrap">© Uthuse. Prøveforside, ikke offisiell nettside.</div></footer>
+</body>
+</html>
